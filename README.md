@@ -34,7 +34,9 @@ Docker provides a streamlined method to generate the final report, including all
 
 ## Link to Image on DockerHub
 
-The image is available on DockerHub and can be accessed using: docker pull YOUR_DOCKERHUB_USERNAME/project_image:latest
+The image is available on DockerHub and can be accessed using: docker pull madelynhill/final_image:latest
+
+https://hub.docker.com/repository/docker/madelynhill/final_image/general
 
 ## Generating the Automated Report
 
