@@ -22,3 +22,21 @@ OR use this shortcut using the Makefile:
 
 1. Run 'make install' in the terminal
 2. Verify that this worked properly by running 'renv::status()' in the console
+
+# Using Docker to Generate the Report
+
+Docker provides a streamlined method to generate the final report, including all required package installations.
+
+## Building the Image
+
+1. Ensure that Docker is running and you are in the root directory of the project.
+2. Execute: docker build -t YOUR_DOCKERHUB_USERNAME/project_image:latest .
+
+## Link to Image on DockerHub
+
+The image is available on DockerHub and can be accessed using: docker pull YOUR_DOCKERHUB_USERNAME/project_image:latest
+
+## Generating the Automated Report
+
+1. Run 'make report'
+2. The completed report will be stored in final_report/Final_Project.html
